@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eldar Qaqulya</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:18px 12px;
+ background:#09090f;color:white;
+ font-family:Arial,sans-serif;
+}
+main{max-width:700px;margin:auto}
+header{text-align:center;padding:20px}
+h1{
+ color:#ff3155;font-size:40px;
+ text-shadow:0 0 20px red;
+}
+.card{
+ background:#171722;
+ border:1px solid #393945;
+ border-radius:18px;
+ padding:18px;margin:17px 0;
+}
+h2{color:#ff526d}
+.warning{
+ background:#421522;color:#ff8295;
+ padding:13px;border-radius:12px;
+ text-align:center;font-weight:bold;
+}
+.photo{
+ width:100%;height:auto;
+ display:block;border-radius:14px;
+ margin-top:15px;
+}
+.bar{
+ height:11px;background:#353541;
+ border-radius:20px;overflow:hidden;
+}
+.fill{
+ height:100%;
+ background:linear-gradient(90deg,#ff3155,#ff91aa);
+}
+.stat{margin:18px 0}
+.statline{
+ display:flex;justify-content:space-between;
+ margin-bottom:8px;
+}
+.percent{color:#ff526d;font-weight:bold}
+.grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:10px;
+}
+.tile{
+ background:#252532;padding:14px;
+ border-radius:12px;
+}
+.tile b{
+ display:block;color:#ff657d;
+ font-size:23px;margin-top:7px;
+}
+li{line-height:2}
+button{
+ width:100%;padding:15px;
+ border:0;border-radius:12px;
+ background:#ff3155;color:white;
+ font-size:16px;font-weight:bold;
+ margin-top:10px;
+}
+#result{
+ background:#29202e;padding:20px;
+ border-radius:12px;text-align:center;
+ color:#ff9db0;font-weight:bold;
+ min-height:65px;
+}
+footer{text-align:center;color:#777;padding:20px}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+ <h1>🤡 ELDAR QAQULYA</h1>
+ <p>Rəsmi biabırçılıq mərkəzi</p>
+</header>
+
+<div class="card">
+ <div class="warning">
+ 🚨 QAQULYA AŞKARLANDI
+ </div>
+
+ <img class="photo" src="41002.jpg"
+ alt="Eldar Qaqulya"
+ onerror="this.alt='Şəkil tapılmadı. 41002.jpg faylını GitHub-a yüklə.'">
+
+ <h2 style="text-align:center">
+ 👑 ELDAR KÖRPƏSİ
+ </h2>
+</div>
+
+<div class="card">
+ <h2>📊 ELDARIN STATİSTİKASI</h2>
+
+ <div class="stat">
+  <div class="statline">
+   Hörmət səviyyəsi
+   <b class="percent">3%</b>
+  </div>
+  <div class="bar">
+   <div class="fill" style="width:3%"></div>
+  </div>
+ </div>
+
+ <div class="stat">
+  <div class="statline">
+   Gündəlik söyülmə faizi
+   <b class="percent">97%</b>
+  </div>
+  <div class="bar">
+   <div class="fill" style="width:97%"></div>
+  </div>
+ </div>
+
+ <div class="stat">
+  <div class="statline">
+   Beyin aktivliyi
+   <b class="percent">1%</b>
+  </div>
+  <div class="bar">
+   <div class="fill" style="width:1%"></div>
+  </div>
+ </div>
+
+ <div class="grid">
+  <div class="tile">🤡 Təlxəklik<b>99%</b></div>
+  <div class="tile">💬 Söyüş sayı<b>247</b></div>
+  <div class="tile">💔 Ciddiyə alınma<b>0%</b></div>
+  <div class="tile">🚨 Biabırçılıq<b>100%</b></div>
+ </div>
+</div>
+
+<div class="card">
+ <h2>🫀 BƏDƏN ELDARDAN İMTİNA EDİR</h2>
+
+ <div class="warning">
+ ORQANİZM TƏRƏFİNDƏN RƏDD EDİLDİ
+ </div>
+
+ <ul>
+  <li>🧠 Beyin: Mən bu adamla işləyə bilmərəm.</li>
+  <li>❤️ Ürək: Məsuliyyəti qəbul etmirəm.</li>
+  <li>🫁 Ağciyər: Səbrimiz tükənib.</li>
+  <li>🦵 Ayaqlar: Daşımaq istəmirik.</li>
+  <li>🍽️ Mədə: Bu vəziyyəti həzm edə bilmirəm.</li>
+ </ul>
+
+ <h2>Bədənin Eldarı qəbul etməsi</h2>
+ <h1>0.01%</h1>
+</div>
+
+<div class="card">
+ <h2>💻 QAQULYA XƏTALARI</h2>
+ <ul>
+  <li>ERROR 404: Məntiq tapılmadı.</li>
+  <li>ERROR 500: Beyin cavab vermir.</li>
+  <li>ERROR 403: Hörmətə giriş qadağandır.</li>
+  <li>ERROR 999: Normal insan tapılmadı.</li>
+ </ul>
+</div>
+
+<div class="card">
+ <h2>🤬 ELDARIN SÖYÜŞ GENERATORU</h2>
+
+ <div id="result">
+  Eldar gözləyir... 😂
+ </div>
+
+ <button onclick="soyuş()">
+ 🤬 ELDARI SÖY
+ </button>
+
+ <button onclick="hesabat()">
+ 📊 GÜNÜN HESABATI
+ </button>
+</div>
+
+<footer>
+ ELDAR QAQULYA © 2026
+ <br>Yalnız zarafat məqsədilə 😂
+</footer>
+
+</main>
+
+<script>
+const soyusler=[
+ "Eldar girdim-çıxdım 😂",
+ "Eldar, yaşayıvı sikik!",
+ "Eldar peşka!",
+ "Eldar çalan!",
+ "Ay Eldar, Qaqulya!",
+ "Eldar, sən lap ayrı aləmsən!",
+ "Eldar, sistemin xarabdır!",
+ "Eldar, sənə format lazımdır!",
+ "Eldar, hörmət serveri səni blokladı!",
+ "Eldar, bədən belə səndən imtina edib!",
+ "Eldar, yenə nə hoqqa çıxarırsan?",
+ "Eldar, sən bir nömrəli Qaqulyasan!"
+];
+
+const hesabatlar=[
+ "Hörmət səviyyəsi yenə aşağı düşdü! 🤡",
+ "Bədən Eldarla əməkdaşlığı dayandırdı!",
+ "Beyin cavab vermir. ERROR 404!",
+ "Eldar bu gün də peşka titulunu qorudu!",
+ "Orqanizm sahib dəyişmək istəyir!",
+ "Qaqulya sistemi yenidən çökdü!",
+ "Günün nəticəsi: 0 məntiq, 100% biabırçılıq!"
+];
+
+function soyuş(){
+ let n=Math.floor(Math.random()*soyusler.length);
+ document.getElementById("result").innerText=soyusler[n];
+}
+
+function hesabat(){
+ let n=Math.floor(Math.random()*hesabatlar.length);
+ document.getElementById("result").innerText=hesabatlar[n];
+}
+</script>
+
+</body>
+</html>
